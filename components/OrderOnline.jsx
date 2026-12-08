@@ -1,13 +1,11 @@
 import { ArrowUpRight, Phone } from 'lucide-react';
-import EmberCanvas from './EmberCanvas';
 import Meals from './Meals';
 import { SwiggyIcon, WhatsAppIcon, ZomatoIcon } from './BrandIcons';
 import { site, whatsappLink } from '@/data/site';
 
 export default function OrderOnline() {
   return (
-    <section className="order section" id="order" aria-labelledby="order-title">
-      <EmberCanvas />
+    <section className="order section theme-ink" id="order" aria-labelledby="order-title">
       <div className="container order-inner">
         <header className="section-head reveal">
           <p className="script">Craving something special?</p>

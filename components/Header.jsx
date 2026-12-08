@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu as MenuIcon, Phone, X } from 'lucide-react';
 import Logo from './Logo';
+import OpenStatus from './OpenStatus';
 import { SwiggyIcon, ZomatoIcon, WhatsAppIcon } from './BrandIcons';
 import { site, whatsappLink } from '@/data/site';
 import { hoursSummary } from '@/lib/hours';
@@ -27,10 +28,11 @@ export default function Header() {
     let ticking = false;
     const update = () => {
       // Over the home page hero the header stays clear (the hero's name flies
-      // into it); it turns solid when the first sheet reaches the top.
+      // into it) and turns solid when the first sheet reaches the top. Pages
+      // without the hero are light, so their header is solid from the start.
       const hero = document.querySelector('.hero-stack .hero');
       const headerH = document.querySelector('.site-header')?.offsetHeight || 80;
-      setScrolled(window.scrollY > (hero ? hero.offsetHeight - headerH : 24));
+      setScrolled(hero ? window.scrollY > hero.offsetHeight - headerH : true);
       ticking = false;
     };
     const onScroll = () => {
@@ -89,7 +91,7 @@ export default function Header() {
 
         <nav id={navId} className={`site-nav${open ? ' is-open' : ''}`} aria-label="Main">
           <ul className="nav-links">
-            {NAV.map((item) => (
+            {NAV.map((item, i) => (
               <li key={item.id}>
                 <Link
                   href={item.href}
@@ -97,6 +99,9 @@ export default function Header() {
                   aria-current={active === item.id && pathname !== '/' ? 'page' : undefined}
                   onClick={close}
                 >
+                  <span className="nav-num" aria-hidden="true">
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
                   {item.label}
                 </Link>
               </li>
@@ -126,11 +131,18 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
+          <OpenStatus className="header-status" />
           <a className="header-call" href={site.phone.href} aria-label={`Call ${site.phone.display}`}>
             <Phone size={17} aria-hidden="true" />
-            <span>{site.phone.display}</span>
           </a>
-          <button type="button" className="btn btn-red header-order" data-order data-magnetic aria-haspopup="dialog">
+          <button
+            type="button"
+            className="btn btn-red header-order"
+            data-order
+            data-magnetic
+            data-cursor="Order"
+            aria-haspopup="dialog"
+          >
             Order now
           </button>
           <button

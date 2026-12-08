@@ -17,7 +17,7 @@ const SLIDES = [
 
 export default function Gallery() {
   return (
-    <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
+    <section className="gallery section theme-ink" id="gallery" aria-labelledby="gallery-title">
       <header className="section-head reveal">
         <p className="script">Visual feast</p>
         <h2 data-split id="gallery-title">From our kitchen</h2>

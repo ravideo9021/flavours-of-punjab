@@ -8,7 +8,7 @@ const rice = menu.find((c) => c.id === 'rice-breads').sections.find((s) => s.tit
 
 export default function RiceDelights() {
   return (
-    <section className="rice section" aria-labelledby="rice-title">
+    <section className="rice section theme-sarson" aria-labelledby="rice-title">
       <div className="rice-bowl rice-bowl--left" aria-hidden="true">
         <Picture name="rice-bowl" alt="" sizes="(max-width: 1040px) 30vw, 380px" />
       </div>

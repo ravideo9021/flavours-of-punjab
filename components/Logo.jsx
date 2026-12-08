@@ -1,10 +1,9 @@
 import Link from 'next/link';
 
 /**
- * Wordmark. Each word is its own element: Safari only paints a gradient
- * `background-clip: text` on an element's own text, and a child with its own
- * layer inside a clipped parent renders as transparent text. The hero repeats
- * this markup at a much larger size so its title can fly into the logo.
+ * Wordmark: "FLAVOURS of PUNJAB" in Anek's condensed capitals with a small
+ * raised "of". The hero repeats this markup at a much larger size so its
+ * title can fly into the logo (Motion.jsx).
  */
 export default function Logo({ className = '', onClick }) {
   return (

@@ -61,7 +61,7 @@ const structuredData = {
 
 export default function Faq() {
   return (
-    <section className="faq section section--open" id="faq" aria-labelledby="faq-title">
+    <section className="faq section theme-sarson" id="faq" aria-labelledby="faq-title">
       <script
         type="application/ld+json"
         // JSON-LD must be inline; the content is static and escapes "<".

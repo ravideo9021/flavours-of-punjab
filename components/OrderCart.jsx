@@ -69,7 +69,7 @@ export default function OrderCart() {
 
       <dialog
         ref={dialogRef}
-        className="sheet-dialog"
+        className="sheet-dialog theme-paper"
         aria-labelledby="cart-title"
         onClose={() => lockScroll(false)}
         onClick={(e) => e.target === e.currentTarget && close()}

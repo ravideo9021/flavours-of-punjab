@@ -36,6 +36,7 @@ function AddToOrder({ slug, className = '' }) {
             type="button"
             className="add-price"
             data-qty={qty || undefined}
+            data-cursor="Add"
             onClick={() => {
               const line = cart.add(item.slug, portion);
               if (line) announce(`Added ${what}. ${line.qty} in your order.`);

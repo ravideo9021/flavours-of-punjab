@@ -8,7 +8,7 @@ import { hoursSummary } from '@/lib/hours';
 export default function Visit() {
   const { address } = site;
   return (
-    <section className="visit section section--open" id="visit" aria-labelledby="visit-title">
+    <section className="visit section theme-ink" id="visit" aria-labelledby="visit-title">
       <div className="container visit-grid">
         <div className="visit-info reveal">
           <p className="script">Visit us</p>

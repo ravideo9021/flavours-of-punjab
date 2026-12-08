@@ -25,7 +25,7 @@ export default function Meals() {
         {meals.map((meal) => {
           const { lines, total, perPerson } = priceMeal(meal);
           return (
-            <li key={meal.id} className="meal-card reveal">
+            <li key={meal.id} className="meal-card theme-paper reveal">
               <div className="meal-photos" aria-hidden="true">
                 {meal.photos.map((name) => (
                   <Picture key={name} name={name} alt="" sizes="(max-width: 740px) 38vw, 150px" />

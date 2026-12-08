@@ -7,7 +7,7 @@ import { hoursSummary } from '@/lib/hours';
 export default function Footer() {
   const { address } = site;
   return (
-    <footer className="site-footer">
+    <footer className="site-footer theme-red">
       <div className="container footer-cta">
         <div>
           <p className="script">Hungry?</p>
@@ -16,7 +16,14 @@ export default function Footer() {
           </h2>
         </div>
         <div className="footer-cta-actions">
-          <button type="button" className="btn btn-gold btn-lg" data-order data-magnetic aria-haspopup="dialog">
+          <button
+            type="button"
+            className="btn btn-gold btn-lg"
+            data-order
+            data-magnetic
+            data-cursor="Order"
+            aria-haspopup="dialog"
+          >
             Order online <ArrowUpRight size={18} aria-hidden="true" />
           </button>
           <a className="btn btn-outline btn-lg" href={site.phone.href} data-magnetic>

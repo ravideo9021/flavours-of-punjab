@@ -33,7 +33,7 @@ export default function OrderSheet() {
   return (
     <dialog
       ref={dialogRef}
-      className="sheet-dialog"
+      className="sheet-dialog theme-paper"
       aria-labelledby="order-sheet-title"
       onClose={() => lockScroll(false)}
       onClick={(e) => e.target === e.currentTarget && close()}

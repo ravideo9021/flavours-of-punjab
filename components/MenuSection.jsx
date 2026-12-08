@@ -4,7 +4,7 @@ import MenuExplorer from './MenuExplorer';
 
 export default function MenuSection() {
   return (
-    <section className="menu-section section section--open" id="menu" aria-labelledby="menu-title">
+    <section className="menu-section section theme-paper" id="menu" aria-labelledby="menu-title">
       <div className="container">
         <div className="menu-card">
           <header className="section-head reveal">

@@ -4,7 +4,7 @@ export const metadata = { title: 'Page not found' };
 
 export default function NotFound() {
   return (
-    <section className="not-found">
+    <section className="not-found theme-paper">
       <div className="container">
         <p className="script">Oops</p>
         <h1>This dish isn&apos;t on the menu</h1>

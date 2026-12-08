@@ -19,7 +19,7 @@ export default function Reviews() {
   const writeUrl = site.reviews.googleWrite || site.reviews.google;
 
   return (
-    <section className="reviews section section--open" id="reviews" aria-labelledby="reviews-title">
+    <section className="reviews section theme-paper" id="reviews" aria-labelledby="reviews-title">
       <div className="container">
         <header className="section-head reveal">
           <p className="script">What our guests say</p>

@@ -4,7 +4,6 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
-import AmbientBackground from '@/components/AmbientBackground';
 import OrderSheet from '@/components/OrderSheet';
 import OrderCart from '@/components/OrderCart';
 import Motion from '@/components/Motion';
@@ -14,32 +13,38 @@ import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
 // Self-hosted, subset fonts (see assets/fonts/README.md).
-// Gloock: an editorial high-contrast serif for headings and prices.
-const display = localFont({
-  src: [{ path: '../assets/fonts/Gloock-400.woff2', weight: '400', style: 'normal' }],
+// Anek, by the Indian foundry Ek Type, is one variable family drawn for Latin
+// and Gurmukhi together, with width (75-100) and weight (400-800) axes: the
+// condensed capitals for headings and the normal width for text are one font.
+const anek = localFont({
+  src: [{ path: '../assets/fonts/AnekLatin-Variable.woff2', weight: '400 800', style: 'normal' }],
   display: 'swap',
-  variable: '--font-gloock',
-  adjustFontFallback: 'Times New Roman',
-  fallback: ['Georgia', 'Times New Roman', 'serif'],
-});
-
-// Schibsted Grotesk: one variable file (weights 400-900) for text, labels and buttons.
-const text = localFont({
-  src: [{ path: '../assets/fonts/SchibstedGrotesk-Variable.woff2', weight: '400 900', style: 'normal' }],
-  display: 'swap',
-  variable: '--font-schibsted',
+  variable: '--font-anek',
+  declarations: [{ prop: 'font-stretch', value: '75% 100%' }],
   fallback: ['system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
 });
 
-// Tiro Gurmukhi for the Punjabi lettering; only downloaded where Gurmukhi appears.
-const gurmukhi = localFont({
-  src: [{ path: '../assets/fonts/TiroGurmukhi-400.woff2', weight: '400', style: 'normal' }],
+// The Gurmukhi half of Anek, plus the rupee sign (the Latin file has none).
+const anekGurmukhi = localFont({
+  src: [{ path: '../assets/fonts/AnekGurmukhi-Variable.woff2', weight: '400 800', style: 'normal' }],
   display: 'swap',
-  preload: false,
-  variable: '--font-tiro-gurmukhi',
-  declarations: [{ prop: 'unicode-range', value: 'U+0A01-0A75, U+25CC' }],
+  variable: '--font-anek-gurmukhi',
+  declarations: [
+    { prop: 'font-stretch', value: '75% 100%' },
+    { prop: 'unicode-range', value: 'U+0A01-0A76, U+20B9, U+25CC, U+0964-0965, U+200C-200D' },
+  ],
   adjustFontFallback: false,
   fallback: ['Noto Sans Gurmukhi', 'Gurmukhi MN', 'sans-serif'],
+});
+
+// Geist Mono for the small print: times, labels and prices.
+const mono = localFont({
+  src: [{ path: '../assets/fonts/GeistMono-Variable.woff2', weight: '400 600', style: 'normal' }],
+  display: 'swap',
+  preload: false,
+  variable: '--font-geist-mono',
+  adjustFontFallback: false,
+  fallback: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
 });
 
 const title = 'Flavours Of Punjab | Authentic Punjabi Restaurant in Rajinder Nagar, Delhi';
@@ -73,7 +78,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#0D0B09',
+  themeColor: '#15110D',
   colorScheme: 'dark',
   width: 'device-width',
   initialScale: 1,
@@ -124,7 +129,7 @@ export default function RootLayout({ children }) {
     <html
       lang="en-IN"
       data-scroll-behavior="smooth"
-      className={`${display.variable} ${text.variable} ${gurmukhi.variable} no-js`}
+      className={`${anek.variable} ${anekGurmukhi.variable} ${mono.variable} no-js`}
       suppressHydrationWarning
     >
       <body>
@@ -141,7 +146,6 @@ export default function RootLayout({ children }) {
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <AmbientBackground />
         <Header />
         <main id="main" tabIndex={-1}>
           {children}

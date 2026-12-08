@@ -10,7 +10,7 @@ export default function PlattersBanner() {
   const veg = getItem('tandoori-platter-veg');
 
   return (
-    <section className="platters" aria-labelledby="platters-title">
+    <section className="platters theme-ink" aria-labelledby="platters-title">
       <div className="platters-bg" aria-hidden="true">
         <Picture name="paneer-tikka-slate" alt="" sizes="100vw" blur={false} />
       </div>

@@ -3,7 +3,9 @@
  * reduced-motion users); Motion.jsx speeds it up and reverses it with the
  * scroll.
  */
-export default function Ticker({ items, variant = 'saffron' }) {
+const THEMES = { red: 'theme-red', sarson: 'theme-sarson', ink: 'theme-ink' };
+
+export default function Ticker({ items, variant = 'sarson' }) {
   const row = (key) => (
     <span className="marquee-row" key={key}>
       {items.map((item) => (
@@ -15,7 +17,7 @@ export default function Ticker({ items, variant = 'saffron' }) {
     </span>
   );
   return (
-    <div className={`marquee marquee--${variant}`} aria-hidden="true" data-marquee>
+    <div className={`marquee marquee--${variant} ${THEMES[variant] ?? ''}`} aria-hidden="true" data-marquee>
       <div className="marquee-track">
         {row('a')}
         {row('b')}

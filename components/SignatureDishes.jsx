@@ -55,6 +55,9 @@ const DISHES = [
   },
 ];
 
+// Each plate gets its own flat colour, like a run of food posters.
+const TONES = ['theme-red', 'theme-sarson', 'theme-paper', 'theme-field'];
+
 const SIZES = '(max-width: 740px) 70vw, (max-width: 1040px) 38vw, 380px';
 
 /**
@@ -64,7 +67,7 @@ const SIZES = '(max-width: 740px) 70vw, (max-width: 1040px) 38vw, 380px';
  */
 export default function SignatureDishes() {
   return (
-    <section className="dishes" id="dishes" aria-labelledby="dishes-title" data-hscroll>
+    <section className="dishes theme-ink" id="dishes" aria-labelledby="dishes-title" data-hscroll>
       <div className="dishes-pin">
         <div className="container dishes-head">
           <div>
@@ -73,16 +76,16 @@ export default function SignatureDishes() {
               Signature dishes
             </h2>
           </div>
-          <p className="dishes-hint">Tap a price to add it to your order, then send it to us on WhatsApp.</p>
+          <p className="dishes-hint mono">Tap a price to add it to your order, then send it to us on WhatsApp.</p>
         </div>
 
         <ol className="dishes-track" data-hscroll-track>
           {DISHES.map((d, i) => {
             const item = getItem(d.slug);
             return (
-              <li key={d.slug} className="dish-slide">
-                <span className="dish-index" aria-hidden="true">
-                  {String(i + 1).padStart(2, '0')}
+              <li key={d.slug} className={`dish-slide ${TONES[i % TONES.length]}`}>
+                <span className="dish-index mono" aria-hidden="true">
+                  {String(i + 1).padStart(2, '0')} / {String(DISHES.length).padStart(2, '0')}
                 </span>
                 <div className="dish-media">
                   <Picture name={d.image} alt={d.alt} sizes={SIZES} />

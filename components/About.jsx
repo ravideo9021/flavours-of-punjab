@@ -17,7 +17,8 @@ export default function About() {
             <span lang="pa">ਜੀ ਆਇਆਂ ਨੂੰ</span>
             <span className="gurmukhi-note">“Welcome”, the Punjabi way</span>
           </p>
-          <p className="lead">
+          {/* Fills in word by word as it scrolls past (Motion.jsx) */}
+          <p className="story-fill" data-fill>
             At Flavours Of Punjab we cook the food Punjabi families gather around: smoky tandoori straight from the clay
             oven, velvety butter chicken, slow-cooked dal makhni, fragrant biryani and breads made fresh to order.
           </p>
@@ -50,13 +51,16 @@ export default function About() {
         </div>
 
         <div className="about-visual">
-          <div className="about-arch" data-reveal-img>
-            <Picture
-              name="storefront"
-              alt="The Flavours Of Punjab signboard and dining room on Shankar Road, lit up at night"
-              sizes="(max-width: 1040px) 88vw, 480px"
-            />
-          </div>
+          <figure className="about-photo">
+            <div className="about-arch" data-reveal-img>
+              <Picture
+                name="storefront"
+                alt="The Flavours Of Punjab signboard and dining room on Shankar Road, lit up at night"
+                sizes="(max-width: 1040px) 88vw, 520px"
+              />
+            </div>
+            <figcaption className="mono">Fig. 01 — Our signboard on Shankar Road</figcaption>
+          </figure>
           <div className="about-naan" aria-hidden="true" data-parallax="-0.18">
             <Picture name="paneer-tikka-bowl" alt="" sizes="(max-width: 740px) 44vw, 260px" />
           </div>

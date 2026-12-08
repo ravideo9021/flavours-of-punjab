@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import Picture from './Picture';
 import OrderButton from './OrderButton';
+import LiveClock from './LiveClock';
 import { getItem, priceFrom } from '@/data/menu';
 import { useReducedMotion } from '@/lib/useMediaQuery';
 
@@ -42,10 +43,11 @@ const INTERVAL = 6000;
 const FOOD_SIZES = '(max-width: 740px) 72vw, (max-width: 1040px) 420px, 520px';
 
 /**
- * Full-screen opening: the name of the restaurant set huge behind a turning
- * plate of its signature dishes, with two glass lenses drifting over a tandoor
- * glow. On larger screens the name flies up into the header logo as you scroll
- * (see Motion.jsx); the plates are a paused-on-hover, keyboard-friendly carousel.
+ * Full-screen opening on ink: the name of the restaurant in huge condensed
+ * capitals, with the plate of the moment turning in its brass ring of text
+ * just over it, and a mustard "welcome" sticker in Gurmukhi. On larger
+ * screens the name flies up into the header logo as you scroll (Motion.jsx);
+ * the plates are a paused-on-hover, keyboard-friendly carousel.
  */
 export default function Hero() {
   const [current, setCurrent] = useState(0);
@@ -111,7 +113,7 @@ export default function Hero() {
   return (
     <section
       ref={rootRef}
-      className="hero"
+      className="hero theme-ink"
       aria-roledescription="carousel"
       aria-label="Signature dishes"
       onPointerEnter={(e) => e.pointerType === 'mouse' && setHold(true)}
@@ -119,10 +121,6 @@ export default function Hero() {
       onFocus={() => setHold(true)}
       onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setHold(false)}
     >
-      <div className="hero-backdrop" aria-hidden="true">
-        <span className="hero-lens hero-lens--a" />
-        <span className="hero-lens hero-lens--b" />
-      </div>
 
       <h1 className="hero-wordmark" data-dock>
         <span className="sr-only">Flavours of Punjab, an authentic Punjabi restaurant in Old Rajinder Nagar, New Delhi</span>
@@ -142,16 +140,20 @@ export default function Hero() {
       <div className="hero-content">
         <div className="hero-top container">
           <p className="hero-label">
-            Punjabi kitchen<span className="hero-label-long"> · Old Rajinder Nagar, New Delhi</span>
+            Punjabi kitchen<span className="hero-label-long"> — Old Rajinder Nagar, New Delhi</span>
           </p>
-          <p className="hero-label hero-label--pa" lang="pa">
-            ਜੀ ਆਇਆਂ ਨੂੰ
+          <p className="hero-label">
+            <LiveClock />
           </p>
         </div>
 
 
+        <p className="sticker hero-sticker">
+          <span lang="pa">ਜੀ ਆਇਆਂ ਨੂੰ</span>
+          <small>Welcome, the Punjabi way</small>
+        </p>
+
         <div className="hero-dish">
-          <div className="hero-glow" aria-hidden="true" />
           <svg className="hero-ring" viewBox="0 0 400 400" aria-hidden="true">
             <defs>
               <path id="hero-ring-path" d="M200,200 m-184,0 a184,184 0 1,1 368,0 a184,184 0 1,1 -368,0" />
@@ -163,11 +165,6 @@ export default function Hero() {
               </textPath>
             </text>
           </svg>
-          <div className="hero-steam" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </div>
           {SLIDES.map((s, i) => {
             if (i > loadedUpTo) return null;
             const state = i === current ? (interacted ? 'is-entering' : 'is-active') : i === previous ? 'is-leaving' : '';
@@ -187,7 +184,7 @@ export default function Hero() {
 
         <div className="hero-bottom container">
           <div className="hero-now" aria-live={playing ? 'off' : 'polite'}>
-            <span className="hero-now-label">Now serving</span>
+            <span className="hero-now-label">Now serving · {String(current + 1).padStart(2, '0')}/{String(SLIDES.length).padStart(2, '0')}</span>
             <span key={current} className={`hero-now-name${interacted ? ' is-changing' : ''}`}>
               {slide.name}
             </span>

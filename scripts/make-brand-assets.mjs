@@ -8,9 +8,11 @@
  *   app/icon.svg, app/apple-icon.png, public/icon-192.png, public/icon-512.png,
  *   public/icon-maskable-512.png, app/opengraph-image.jpg (+ .alt.txt)
  *
- * The share image renders text with the brand fonts, so install Gloock and
- * Schibsted Grotesk (Medium and SemiBold) locally before re-running. Static
- * TTFs can be made from the files in assets/fonts or from Google Fonts.
+ * The share image renders text with the brand fonts, so install them locally
+ * before re-running, as static TTFs with these family names: "Anek Condensed"
+ * (Anek Latin at width 75, weight 760), "Anek Text" (width 100, weight 500),
+ * "Anek Gurmukhi FOP" (weight 700) and "Geist Mono FOP" (weight 500). They can
+ * be cut from the variable files in assets/fonts with fontTools' instancer.
  */
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -51,35 +53,32 @@ async function icons() {
 async function shareImage() {
   const W = 1200;
   const H = 630;
-  const background = await sharp(out('assets/photos/hero-bg-butter-chicken.webp'))
-    .resize(W, H, { fit: 'cover', position: 'left' })
-    .modulate({ brightness: 0.55 })
-    .toBuffer();
-  const dish = await sharp(out('assets/photos/butter-chicken-bowl.webp')).resize({ height: 500 }).toBuffer();
-  const shade = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
-    <defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#0D0B09" stop-opacity=".96"/><stop offset=".55" stop-color="#0D0B09" stop-opacity=".78"/><stop offset="1" stop-color="#0D0B09" stop-opacity=".2"/></linearGradient>${GOLD}</defs>
-    <rect width="${W}" height="${H}" fill="url(#s)"/>
+  // Flat ink, like the hero: the name in condensed capitals, the plate in its
+  // brass ring, a mustard welcome sticker. No photo backdrop, no gradients.
+  const dish = await sharp(out('assets/photos/butter-chicken-bowl.webp')).resize({ height: 430 }).toBuffer();
+  const base = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
+    <rect width="${W}" height="${H}" fill="#15110D"/>
+    <circle cx="905" cy="300" r="246" fill="none" stroke="#B8974F" stroke-width="1.5" stroke-dasharray="1.5 9" stroke-linecap="round" opacity=".8"/>
   </svg>`);
   const text = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
-    <defs>${GOLD}</defs>
-    <text x="74" y="138" font-family="Schibsted Grotesk" font-weight="600" font-size="22" letter-spacing="5" fill="#E8832A">AUTHENTIC TASTE OF PUNJAB</text>
-    <text x="66" y="276" font-family="Gloock" font-size="138" letter-spacing="-2" fill="url(#g)">Flavours</text>
-    <text x="72" y="338" font-family="Gloock" font-size="58" fill="#E8832A">of</text>
-    <text x="150" y="410" font-family="Gloock" font-size="138" letter-spacing="-2" fill="url(#g)">Punjab</text>
-    <text x="74" y="492" font-family="Schibsted Grotesk" font-weight="500" font-size="29" fill="#F2E8D5">Punjabi family restaurant · Old Rajinder Nagar</text>
-    <text x="74" y="540" font-family="Schibsted Grotesk" font-weight="600" font-size="20" letter-spacing="4" fill="#A8977F">DINE-IN · TAKEAWAY · DELIVERY · CATERING</text>
+    <text x="64" y="84" font-family="Geist Mono FOP" font-size="19" letter-spacing="1" fill="#EFE7D6" fill-opacity=".72">PUNJABI KITCHEN — OLD RAJINDER NAGAR, NEW DELHI</text>
+    <text x="60" y="282" font-family="Anek Condensed" font-weight="700" font-size="184" letter-spacing="-2" fill="#EFE7D6">FLAVOURS</text>
+    <text x="64" y="370" font-family="Anek Condensed" font-weight="700" font-size="74" fill="#E9B425">OF</text>
+    <text x="156" y="450" font-family="Anek Condensed" font-weight="700" font-size="184" letter-spacing="-2" fill="#EFE7D6">PUNJAB</text>
+    <text x="64" y="562" font-family="Geist Mono FOP" font-size="19" letter-spacing="1" fill="#E9B425">DINE-IN · TAKEAWAY · DELIVERY · CATERING</text>
+    <g transform="translate(1072 508) rotate(-12)">
+      <circle r="76" fill="#E9B425"/>
+      <text y="-4" text-anchor="middle" font-family="Anek Gurmukhi FOP" font-weight="700" font-size="25" fill="#15110D">ਜੀ ਆਇਆਂ ਨੂੰ</text>
+      <text y="26" text-anchor="middle" font-family="Geist Mono FOP" font-size="12" letter-spacing="1" fill="#15110D">WELCOME</text>
+    </g>
   </svg>`);
-  await sharp(background)
-    .composite([
-      { input: shade },
-      { input: dish, left: W - 530, top: 65 },
-      { input: text },
-    ])
-    .jpeg({ quality: 84, mozjpeg: true })
+  await sharp(base)
+    .composite([{ input: dish, left: 905 - 215, top: 300 - 215 }, { input: text }])
+    .jpeg({ quality: 86, mozjpeg: true })
     .toFile(out('app/opengraph-image.jpg'));
   await writeFile(
     out('app/opengraph-image.alt.txt'),
-    'Flavours Of Punjab — butter chicken and the restaurant name on a dark background',
+    'Flavours Of Punjab — the name in large capitals beside a bowl of butter chicken on a dark background',
   );
 }
 

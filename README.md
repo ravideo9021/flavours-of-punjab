@@ -7,9 +7,63 @@ outdoor catering.
 Built with **Next.js 16** (App Router, static pages) and **React 19**, plain CSS,
 pre-optimised AVIF/WebP images, and GSAP + Lenis for the scroll motion.
 
-## What's new in version 3
+## What's new in version 3.1
 
-A new look and an easier way to order.
+A premium redesign, built on the sites the owner admires (Chande Bootcamp,
+PTSD HQ, Polpharma Biologics): confident condensed type, flat colour and
+paper, small monospace details, and fewer effects.
+
+**Type**
+
+- **Anek**, a variable family from the Indian foundry Ek Type, drawn for Latin
+  and Gurmukhi together. Headings are its condensed capitals, set tight; text
+  is the same family at normal width; the Punjabi words (ਜੀ ਆਇਆਂ ਨੂੰ, ਪੰਜਾਬ,
+  ਤੰਦੂਰ) come from its Gurmukhi half, so English and Punjabi match.
+- **Geist Mono** for the small print: section labels, times, prices, notes.
+- It replaces Gloock, Schibsted Grotesk and Tiro Gurmukhi from version 3.0.
+
+**Colour**
+
+- Every section is one flat colour: ink, warm paper, tandoor red or sarson
+  (mustard-field yellow). No gradients, glows, glass or smoke.
+- Tandoor red is the one action colour (Order, Add, Send); mustard marks
+  highlights on dark sections; the golden rings are flat brass.
+- The gold WebGL smoke behind the page and the ember sparks in Order online
+  are gone (the page is calmer and loads less JavaScript).
+
+**Signature details**
+
+- **Hero:** "FLAVOURS of PUNJAB" across the screen, the plate of the moment in
+  its brass ring of text just over the name, a mustard sticker saying ਜੀ ਆਇਆਂ
+  ਨੂੰ ("welcome"), and the live time in Delhi. The name still flies into the
+  header logo as you scroll.
+- **Header:** a capsule of numbered links, the live open / closed status and
+  one red Order button.
+- **Section labels** are numbered (01 —— Our story, 02 —— Chef's
+  recommendations …) and one phrase per heading is boxed like a marker.
+- **Our story:** the first paragraph is set large and fills in word by word as
+  it scrolls past.
+- **Signature dishes:** each plate is a flat-colour poster (red, mustard,
+  paper, green) in the sideways-sliding row.
+- **Ready-made meals** look like paper receipts with a torn edge.
+- **Cursor:** on a computer, a mustard dot follows the mouse and turns into a
+  disc that says "Add", "Order" or "Menu" over those buttons.
+- **Order bar:** the running total is an ink pill along the bottom of the
+  screen; the order dialogs are paper sheets.
+- **Footer:** tandoor red, ending in "FLAVOURS OF PUNJAB" across the full
+  width.
+- The share image for WhatsApp and Instagram links is redrawn in the new
+  style.
+
+**Speed and access**
+
+- Mobile Lighthouse in testing: Performance about 87 on the home page and 93
+  on the menu page (version 3.0: about 79 and 76); Accessibility 100. Every
+  text colour pairing meets WCAG AA contrast.
+
+## What's new in version 3.0
+
+An easier way to order (the look from 3.0 was replaced in 3.1, above).
 
 **Ordering is quicker**
 
@@ -26,24 +80,6 @@ A new look and an easier way to order.
 - **Quick actions** under the hero: order online, see the menu, book a table
   (WhatsApp with the day, time and number of guests to fill in) and directions.
 - The Swiggy and Zomato buttons stay on the hero, as before.
-
-**A new look**
-
-- **New type.** Gloock (a sharp, high-contrast serif) for the name and
-  headings, Schibsted Grotesk for text and buttons, and Tiro Gurmukhi for the
-  Punjabi words. It replaces Barlow Condensed in capitals and the script font,
-  which looked like every other template.
-- **Hero:** the name runs across the screen in gold, with the turning plate
-  and its golden ring of text below and glass lenses floating over the glow.
-  As you scroll, the cream page rises over the hero like a sheet and the name
-  flies into the logo in the header.
-- **Signature dishes:** seven plates in a row that slides sideways as you
-  scroll on a computer (a swipeable row on phones and tablets), each with its
-  prices ready to add to the order.
-- Headings rise line by line, photos unveil from the bottom, the marquees of
-  dish names speed up and reverse with your scroll, and buttons lean towards
-  the mouse. The footer ends with a large "Flavours of Punjab".
-- The golden rings (hero plate, About seal, breads, platters) are kept.
 
 **Speed, access and security**
 
@@ -203,7 +239,7 @@ components/          one file per section / UI piece (Hero, MenuExplorer, Events
 data/                site facts, menu, reviews, generated image manifest
 lib/                 opening-hours logic, the WhatsApp order (cart.js), media-query hook
 assets/photos/       high-quality master photos (not served directly)
-assets/fonts/        self-hosted Gloock, Schibsted Grotesk and Tiro Gurmukhi subsets (OFL)
+assets/fonts/        self-hosted Anek (Latin and Gurmukhi) and Geist Mono subsets (OFL)
 scripts/             image pipeline and brand-asset generator
 public/media/        generated AVIF/WebP files (content-hashed, cached forever)
 ```
@@ -217,7 +253,7 @@ public/media/        generated AVIF/WebP files (content-hashed, cached forever)
 ## License
 
 All rights reserved. This website and its content are the property of
-Flavours Of Punjab. Gloock, Schibsted Grotesk and Tiro Gurmukhi are used under
+Flavours Of Punjab. Anek Latin, Anek Gurmukhi and Geist Mono are used under
 the SIL Open Font License (`assets/fonts/OFL.txt`); brand icons are from Simple
 Icons (CC0). GSAP is used under its standard no-charge license and Lenis under
 the MIT license.

@@ -21,6 +21,7 @@ export default function OrderButton({ brand }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Order on ${name}`}
+      data-cursor="Order"
     >
       <span className="order-btn-dot" aria-hidden="true" />
       <span className="order-btn-label" aria-hidden="true">

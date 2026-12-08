@@ -9,6 +9,7 @@ import { usePathname } from 'next/navigation';
  *
  *   Lenis              smooth scrolling (wheel and trackpad only)
  *   [data-split]       headings reveal line by line
+ *   [data-fill]        a paragraph fills in word by word as it scrolls past
  *   [data-reveal-img]  photos unveil from the bottom as they scroll in
  *   [data-parallax]    elements drift with the scroll (value = speed)
  *   .hero-wordmark     the name flies into the header logo; the first sheet
@@ -17,7 +18,8 @@ import { usePathname } from 'next/navigation';
  *   [data-marquee]     marquees speed up and reverse with the scroll
  *   [data-letters]     the footer wordmark rises letter by letter
  *   [data-magnetic]    buttons lean towards the pointer (mouse only)
- *   cursor dot         follows the mouse and grows over links (mouse only)
+ *   cursor dot         follows the mouse, grows over links and shows a word
+ *                      over [data-cursor] elements, e.g. "Add" (mouse only)
  */
 export default function Motion() {
   const pathname = usePathname();
@@ -71,6 +73,7 @@ export default function Motion() {
       const steps = [
         () => hero(gsap),
         ...gsap.utils.toArray('[data-split]').map((el) => () => splitHeading(gsap, SplitText, el)),
+        ...gsap.utils.toArray('[data-fill]').map((el) => () => fillWords(gsap, SplitText, el)),
         () => revealImages(gsap),
         () => parallax(gsap),
         () => signatureDishes(gsap),
@@ -143,6 +146,26 @@ function splitHeading(gsap, SplitText, el) {
   });
 }
 
+/** Words go from faint to full as the paragraph scrolls through the screen. */
+function fillWords(gsap, SplitText, el) {
+  // From the theme's secondary text colour (still easy to read) to its full
+  // text colour, so the words never drop below a readable contrast.
+  const full = getComputedStyle(el).color;
+  SplitText.create(el, {
+    type: 'words',
+    wordsClass: 'fill-word',
+    aria: 'none',
+    autoSplit: true,
+    onSplit: (self) =>
+      gsap.to(self.words, {
+        color: full,
+        ease: 'none',
+        stagger: 0.1,
+        scrollTrigger: { trigger: el, start: 'top 82%', end: 'bottom 52%', scrub: true },
+      }),
+  });
+}
+
 function revealImages(gsap) {
   gsap.utils.toArray('[data-reveal-img]').forEach((el) => {
     if (onScreen(el)) return;
@@ -172,19 +195,6 @@ function hero(gsap) {
   const sheet = document.querySelector('.hero-stack > .sheet');
   const header = document.querySelector('.site-header');
   const logo = header?.querySelector('.logo');
-
-  // The lenses drift apart as you scroll.
-  gsap.to('.hero-lens--a', {
-    yPercent: -45,
-    xPercent: -10,
-    ease: 'none',
-    scrollTrigger: { trigger: heroEl, start: 'top top', end: 'bottom top', scrub: true },
-  });
-  gsap.to('.hero-lens--b', {
-    yPercent: 55,
-    ease: 'none',
-    scrollTrigger: { trigger: heroEl, start: 'top top', end: 'bottom top', scrub: true },
-  });
 
   if (!sheet) return;
   // The page rises like a sheet: the hero sinks back as the next section covers it.
@@ -284,6 +294,7 @@ function footerLetters(gsap, SplitText) {
     SplitText.create(el, {
       type: 'chars',
       charsClass: 'split-char',
+      aria: 'none',
       mask: 'chars',
       autoSplit: true,
       onSplit: (self) =>
@@ -356,6 +367,9 @@ function cursorDot(gsap) {
   const dot = document.createElement('div');
   dot.className = 'cursor-dot';
   dot.setAttribute('aria-hidden', 'true');
+  const label = document.createElement('span');
+  label.className = 'cursor-label';
+  dot.appendChild(label);
   document.body.appendChild(dot);
   const xTo = gsap.quickTo(dot, 'x', { duration: 0.35, ease: 'power3' });
   const yTo = gsap.quickTo(dot, 'y', { duration: 0.35, ease: 'power3' });
@@ -365,7 +379,10 @@ function cursorDot(gsap) {
     dot.classList.add('is-visible');
   };
   const over = (e) => {
-    dot.classList.toggle('is-link', !!e.target.closest?.('a, button, summary, label, [role="button"]'));
+    const word = e.target.closest?.('[data-cursor]')?.dataset.cursor;
+    if (word) label.textContent = word;
+    dot.classList.toggle('has-label', !!word);
+    dot.classList.toggle('is-link', !word && !!e.target.closest?.('a, button, summary, label, [role="button"]'));
   };
   const hide = () => dot.classList.remove('is-visible');
   window.addEventListener('pointermove', move, { passive: true });

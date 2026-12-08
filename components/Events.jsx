@@ -156,7 +156,7 @@ export default function Events() {
   };
 
   return (
-    <section className="events section" id="events" aria-labelledby="events-title">
+    <section className="events section theme-paper" id="events" aria-labelledby="events-title">
       <div className="container">
         <header className="section-head reveal">
           <p className="script">Celebrate with us</p>

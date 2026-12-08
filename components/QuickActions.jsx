@@ -8,13 +8,13 @@ import { dishCount } from '@/data/menu';
 export default function QuickActions() {
   return (
     <nav className="quick container" aria-label="Quick actions">
-      <button type="button" className="quick-tile quick-tile--primary" data-order aria-haspopup="dialog">
+      <button type="button" className="quick-tile quick-tile--primary" data-order data-cursor="Order" aria-haspopup="dialog">
         <ShoppingBag size={24} aria-hidden="true" />
         <strong>Order online</strong>
         <span>WhatsApp, Swiggy, Zomato or a call</span>
         <ArrowUpRight className="quick-arrow" size={20} aria-hidden="true" />
       </button>
-      <Link href="/menu" className="quick-tile">
+      <Link href="/menu" className="quick-tile" data-cursor="Menu">
         <BookOpen size={24} aria-hidden="true" />
         <strong>See the menu</strong>
         <span>{dishCount} dishes · tap a price to add it</span>

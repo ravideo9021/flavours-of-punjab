@@ -45,7 +45,7 @@ export default function MenuPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(menuStructuredData).replace(/</g, '\\u003c') }}
       />
-      <section className="menu-page">
+      <section className="menu-page theme-paper">
         <div className="container">
           <header className="menu-page-head">
             <p className="script">Our menu</p>

@@ -17,7 +17,7 @@ const BREADS = [
 
 export default function TandoorBreads() {
   return (
-    <section className="breads section" aria-labelledby="breads-title">
+    <section className="breads section theme-paper" aria-labelledby="breads-title">
       <div className="container breads-grid">
         <div className="breads-visual reveal">
           <div className="breads-glow" aria-hidden="true" />

@@ -20,21 +20,21 @@ export default function Home() {
       {/* The hero stays put while the first sheet rises over it. */}
       <div className="hero-stack">
         <Hero />
-        <div className="sheet sheet--paper">
+        <div className="sheet theme-paper">
           <QuickActions />
           <About />
         </div>
       </div>
       <SignatureDishes />
       <Ticker
-        variant="dark"
+        variant="red"
         items={['Tandoori', 'Biryani', 'ਪੰਜਾਬ', 'Butter chicken', 'Dal makhni', 'Naan', 'ਤੰਦੂਰ', 'Malai chaap', 'Paneer tikka']}
       />
       <RiceDelights />
       <TandoorBreads />
       <OrderOnline />
       <MenuSection />
-      <Ticker items={['Butter chicken', 'Dal makhni', 'Biryani', 'Tandoori', 'Paneer tikka', 'Garlic naan', 'Rogan josh', 'Seekh kebab']} />
+      <Ticker variant="sarson" items={['Butter chicken', 'Dal makhni', 'Biryani', 'Tandoori', 'Paneer tikka', 'Garlic naan', 'Rogan josh', 'Seekh kebab']} />
       <PlattersBanner />
       <Events />
       <Gallery />
