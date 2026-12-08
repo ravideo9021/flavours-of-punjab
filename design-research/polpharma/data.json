@@ -1,0 +1,606 @@
+{
+  "url": "https://www.polpharmabiologics.com/",
+  "failed": [
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/css/polpharmaxwidehue-staging.webflow.shared.7ad30b356.min.css",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.odyn.dev/staging/9tjg/bundle.css",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a8c3273d9e7225b8ce1d933_Vector.svg",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/Autoinject_deepgreen.webm",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://unpkg.com/smooothy",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea366a958e0f892178_webclip.png",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea7a678aeceb7e622d_webclip.png",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea61800b462b1f183b_webclip.png",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea055ab63e9d7e2f33_webclip.png",
+      "error": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.odyn.dev/staging/9tjg/bundle.css",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/css/polpharmaxwidehue-staging.webflow.shared.7ad30b356.min.css",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a8c3273d9e7225b8ce1d933_Vector.svg",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://unpkg.com/smooothy",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/Hero_vertical-scrub-mobile.mp4",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/HELISA_5-g1.mp4",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/Autoinject_deepgreen.webm",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.digitaloceanspaces.com/tasma-1440-g1.mp4",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://polpharma.fra1.cdn.digitaloceanspaces.com/Hero_desk_04_09-g1.mp4",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea366a958e0f892178_webclip.png",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea7a678aeceb7e622d_webclip.png",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea61800b462b1f183b_webclip.png",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6aaa7fea055ab63e9d7e2f33_webclip.png",
+      "error": "(mobile) net::ERR_TUNNEL_CONNECTION_FAILED"
+    }
+  ],
+  "hoverLog": [
+    "hover 01 nav: \"nav_brand w-inline-block w--current\"",
+    "hover 02 nav: \"Company\"",
+    "hover 03 nav: \"About us\"",
+    "hover 04 nav: \"What we do\"",
+    "hover 05 nav: \"Pipeline\"",
+    "hover 06 button: \"Contact\"",
+    "hover 07 button: \"Get in touch\"",
+    "hover card: not visible, skipped"
+  ],
+  "desktop": {
+    "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+    "fonts": [],
+    "styles": {
+      "h1": {
+        "text": "Biosimilarity isn’t discovered. It’s engineered.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h2": {
+        "text": "A pure-play biosimilar company with an international track record.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h3": {
+        "text": "We produce impact-driven biosimilars. From concept to commercial supply.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "18.72px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "p": {
+        "text": "Impact-driven",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      "button": {
+        "text": "Get in touch",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "Company\nAbout usWhat we do\nPipelinePartnershipsInsightsCareers\nContact",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      }
+    },
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "scripts": [
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+      "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+      "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+      "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "https://unpkg.com/smooothy",
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": true
+    },
+    "canvases": [],
+    "keyframes": [
+      "dotPulse"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": " w-mod-js",
+    "bodyClass": "",
+    "generator": "Webflow",
+    "scrollHeight": 119037
+  },
+  "scroll_1": 450,
+  "scroll_2": 900,
+  "scroll_3": 1350,
+  "scroll_4": 1800,
+  "scroll_5": 2250,
+  "scroll_6": 2700,
+  "scroll_7": 3150,
+  "scroll_8": 3600,
+  "scroll_9": 4050,
+  "scroll_10": 4500,
+  "scroll_11": 4950,
+  "scroll_12": 5400,
+  "scroll_13": 5850,
+  "scroll_14": 6300,
+  "scroll_15": 6750,
+  "scroll_16": 7200,
+  "desktopAfterScroll": {
+    "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+    "fonts": [],
+    "styles": {
+      "h1": {
+        "text": "Biosimilarity isn’t discovered. It’s engineered.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h2": {
+        "text": "A pure-play biosimilar company with an international track record.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h3": {
+        "text": "We produce impact-driven biosimilars. From concept to commercial supply.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "18.72px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "p": {
+        "text": "Impact-driven",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      "button": {
+        "text": "Get in touch",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "Company\nAbout usWhat we do\nPipelinePartnershipsInsightsCareers\nContact",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      }
+    },
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "scripts": [
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+      "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+      "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+      "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "https://unpkg.com/smooothy",
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": true
+    },
+    "canvases": [],
+    "keyframes": [
+      "dotPulse"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": " w-mod-js",
+    "bodyClass": "",
+    "generator": "Webflow",
+    "scrollHeight": 119037
+  },
+  "mobile": {
+    "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+    "fonts": [],
+    "styles": {
+      "h1": {
+        "text": "Biosimilarity isn’t discovered. It’s engineered.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h2": {
+        "text": "A pure-play biosimilar company with an international track record.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "24px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h3": {
+        "text": "We produce impact-driven biosimilars. From concept to commercial supply.",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "18.72px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "p": {
+        "text": "Impact-driven",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      "button": {
+        "text": "Get in touch",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "Company\nAbout usWhat we do\nPipelinePartnershipsInsightsCareers\nContact",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      }
+    },
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "scripts": [
+      "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a55f3bb4b824306906ca274",
+      "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/js/webflow.b83eefd1.85f9385abb2e0be4.js",
+      "https://cdn.jsdelivr.net/npm/@barba/core@2/dist/barba.umd.js",
+      "https://cdn.jsdelivr.net/npm/@barba/prefetch@2/dist/barba-prefetch.umd.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "https://unpkg.com/smooothy",
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "https://cdn.odyn.dev/staging/9tjg/bundle.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.2.8/dist/unicornStudio.umd.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": true
+    },
+    "canvases": [],
+    "keyframes": [
+      "dotPulse"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": " w-mod-js w-mod-touch",
+    "bodyClass": "",
+    "generator": "Webflow",
+    "scrollHeight": 38395
+  }
+}

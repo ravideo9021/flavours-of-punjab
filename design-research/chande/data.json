@@ -1,0 +1,1062 @@
+{
+  "url": "https://www.chandebootcamp.com/",
+  "failed": [],
+  "hoverLog": [
+    "hover 01 nav: \"EXPLORE GALLERY\"",
+    "hover 02 nav: \"ABOUT US\"",
+    "hover 03 button: \"abs agenda__nav agenda__nav--prev\"",
+    "hover 04 button: \"abs agenda__nav agenda__nav--next\"",
+    "hover 05 card: \"\""
+  ],
+  "desktop": {
+    "title": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+    "fonts": [
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Google Sans Flex",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Herr Von Muellerhoff",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "CHANDE\nBOOTCAMP\nBY. MINGG",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "80.0244px",
+        "fontWeight": "700",
+        "letterSpacing": "-3.20098px",
+        "lineHeight": "57.6176px",
+        "textTransform": "uppercase",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h2": {
+        "text": "AN EVENT FOR\nALL DESIGNERS\nTO CONNECT.\nLISTEN & SHARE",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "79.5px",
+        "fontWeight": "700",
+        "letterSpacing": "-3.18px",
+        "lineHeight": "62.01px",
+        "textTransform": "uppercase",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h3": {
+        "text": "06 YEARS",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.72px",
+        "lineHeight": "28.08px",
+        "textTransform": "uppercase",
+        "color": "rgb(92, 97, 97)"
+      },
+      "p": {
+        "text": "Special event organized byMingg Patreon - Design community",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.24px",
+        "lineHeight": "11.76px",
+        "textTransform": "uppercase",
+        "color": "rgb(16, 42, 25)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "textTransform": "uppercase",
+        "color": "rgb(36, 85, 53)"
+      },
+      "button": {
+        "text": "",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "EXPLORE GALLERY\nABOUT US",
+        "fontFamily": "\"Geist Mono\", ui-monospace, monospace",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.24px",
+        "lineHeight": "11.52px",
+        "textTransform": "uppercase",
+        "color": "rgb(14, 24, 19)"
+      }
+    },
+    "bodyBg": "rgb(244, 243, 235)",
+    "htmlBg": "rgb(245, 240, 227)",
+    "scripts": [
+      "https://www.chandebootcamp.com/_vercel/insights/script.js",
+      "https://www.chandebootcamp.com/assets/vendor/barba.umd.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/lenis.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/gsap.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/CustomEase.min.js",
+      "https://www.chandebootcamp.com/assets/js/chande-settings.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-film.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-loading.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-textbox.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-menu.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-transition.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-reveal.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-hero.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-entrance.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-field.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-home.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-wall.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-cursor.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-bubble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-tilt.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-imgtiles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-parallax.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-titlefx.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-eye.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-chips.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-story.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-circles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-steps.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-members.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-scramble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-sign.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-form.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-poster.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-g3.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-koi.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-flyer.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-devtools.js?v=202611300535"
+    ],
+    "globals": {
+      "gsap": true,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": true,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": true,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 1440,
+        "h": 988,
+        "cssW": 1440,
+        "cssH": 988
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 177,
+        "h": 226,
+        "cssW": 177,
+        "cssH": 226
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "cssW": 1440,
+        "cssH": 900
+      },
+      {
+        "w": 1080,
+        "h": 675,
+        "cssW": 1440,
+        "cssH": 900
+      }
+    ],
+    "keyframes": [
+      "hero-dot",
+      "cmenu-ln",
+      "hs-pills",
+      "hs-pills-m",
+      "hs-pills-sm",
+      "hs-pills-ag",
+      "hs-dots",
+      "hs-line-grow",
+      "hs-line-in",
+      "hs-line-out",
+      "hs-bar",
+      "ab-journey"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "film-on cl-loading lenis",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 15611
+  },
+  "scroll_1": 450,
+  "scroll_2": 900,
+  "scroll_3": 1350,
+  "scroll_4": 1799,
+  "scroll_5": 2249,
+  "scroll_6": 2699,
+  "scroll_7": 3149,
+  "scroll_8": 3599,
+  "scroll_9": 4050,
+  "scroll_10": 4499,
+  "scroll_11": 4949,
+  "scroll_12": 5399,
+  "scroll_13": 5849,
+  "scroll_14": 6299,
+  "scroll_15": 6749,
+  "scroll_16": 7199,
+  "desktopAfterScroll": {
+    "title": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+    "fonts": [
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Google Sans Flex",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Herr Von Muellerhoff",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "CHANDE\nBOOTCAMP\nBY. MINGG",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "80.0244px",
+        "fontWeight": "700",
+        "letterSpacing": "-3.20098px",
+        "lineHeight": "57.6176px",
+        "textTransform": "uppercase",
+        "color": "rgb(244, 243, 235)"
+      },
+      "h2": {
+        "text": "AN EVENT FOR\nALL DESIGNERS\nTO CONNECT.\nLISTEN & SHARE",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "79.5px",
+        "fontWeight": "700",
+        "letterSpacing": "-3.18px",
+        "lineHeight": "62.01px",
+        "textTransform": "uppercase",
+        "color": "rgb(244, 243, 235)"
+      },
+      "h3": {
+        "text": "06 YEARS",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.72px",
+        "lineHeight": "28.08px",
+        "textTransform": "uppercase",
+        "color": "rgb(92, 97, 97)"
+      },
+      "p": {
+        "text": "Special event organized byMingg Patreon - Design community",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.24px",
+        "lineHeight": "11.76px",
+        "textTransform": "uppercase",
+        "color": "rgb(201, 209, 204)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "textTransform": "uppercase",
+        "color": "rgb(36, 85, 53)"
+      },
+      "button": {
+        "text": "",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "EXPLORE GALLERY\nABOUT US",
+        "fontFamily": "\"Geist Mono\", ui-monospace, monospace",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.24px",
+        "lineHeight": "11.52px",
+        "textTransform": "uppercase",
+        "color": "rgb(14, 24, 19)"
+      }
+    },
+    "bodyBg": "rgb(244, 243, 235)",
+    "htmlBg": "rgb(245, 240, 227)",
+    "scripts": [
+      "https://www.chandebootcamp.com/_vercel/insights/script.js",
+      "https://www.chandebootcamp.com/assets/vendor/barba.umd.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/lenis.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/gsap.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/CustomEase.min.js",
+      "https://www.chandebootcamp.com/assets/js/chande-settings.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-film.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-loading.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-textbox.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-menu.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-transition.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-reveal.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-hero.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-entrance.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-field.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-home.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-wall.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-cursor.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-bubble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-tilt.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-imgtiles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-parallax.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-titlefx.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-eye.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-chips.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-story.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-circles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-steps.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-members.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-scramble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-sign.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-form.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-poster.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-g3.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-koi.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-flyer.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-devtools.js?v=202611300535"
+    ],
+    "globals": {
+      "gsap": true,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": true,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": true,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 1440,
+        "h": 988,
+        "cssW": 1440,
+        "cssH": 988
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 176,
+        "h": 225,
+        "cssW": 176,
+        "cssH": 225
+      },
+      {
+        "w": 177,
+        "h": 226,
+        "cssW": 177,
+        "cssH": 226
+      },
+      {
+        "w": 760,
+        "h": 112,
+        "cssW": 760,
+        "cssH": 112
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 351,
+        "cssH": 351
+      },
+      {
+        "w": 760,
+        "h": 445,
+        "cssW": 760,
+        "cssH": 445
+      },
+      {
+        "w": 544,
+        "h": 132,
+        "cssW": 544,
+        "cssH": 132
+      },
+      {
+        "w": 544,
+        "h": 132,
+        "cssW": 544,
+        "cssH": 132
+      },
+      {
+        "w": 760,
+        "h": 112,
+        "cssW": 760,
+        "cssH": 112
+      },
+      {
+        "w": 577,
+        "h": 278,
+        "cssW": 577,
+        "cssH": 278
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "cssW": 1440,
+        "cssH": 900
+      },
+      {
+        "w": 1080,
+        "h": 675,
+        "cssW": 1440,
+        "cssH": 900
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 300,
+        "cssH": 150
+      }
+    ],
+    "keyframes": [
+      "hero-dot",
+      "cmenu-ln",
+      "hs-pills",
+      "hs-pills-m",
+      "hs-pills-sm",
+      "hs-pills-ag",
+      "hs-dots",
+      "hs-line-grow",
+      "hs-line-in",
+      "hs-line-out",
+      "hs-bar",
+      "ab-journey"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "film-on cl-done    hero-row-dark lenis lenis-scrolling lenis-smooth",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 15611
+  },
+  "mobile": {
+    "title": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+    "fonts": [
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "500",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Geist Mono",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Google Sans Flex",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "600",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Phudu",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Herr Von Muellerhoff",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "CHANDE\nBOOTCAMP\nBY. MINGG",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "58.24px",
+        "fontWeight": "700",
+        "letterSpacing": "-2.3296px",
+        "lineHeight": "41.9328px",
+        "textTransform": "uppercase",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h2": {
+        "text": "AN EVENT FOR\nALL DESIGNERS\nTO CONNECT.\nLISTEN & SHARE",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "41.6px",
+        "fontWeight": "700",
+        "letterSpacing": "-1.664px",
+        "lineHeight": "31.616px",
+        "textTransform": "uppercase",
+        "color": "rgb(0, 0, 0)"
+      },
+      "h3": {
+        "text": "06 YEARS",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "41.6px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.832px",
+        "lineHeight": "32.448px",
+        "textTransform": "uppercase",
+        "color": "rgb(92, 97, 97)"
+      },
+      "p": {
+        "text": "Special event organized byMingg Patreon - Design community",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.2px",
+        "lineHeight": "9.8px",
+        "textTransform": "uppercase",
+        "color": "rgb(16, 42, 25)"
+      },
+      "a": {
+        "text": "",
+        "fontFamily": "Phudu, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "textTransform": "uppercase",
+        "color": "rgb(36, 85, 53)"
+      },
+      "button": {
+        "text": "",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)"
+      },
+      "nav": {
+        "text": "EXPLORE GALLERY\nABOUT US",
+        "fontFamily": "\"Geist Mono\", ui-monospace, monospace",
+        "fontSize": "10px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.2px",
+        "lineHeight": "9.6px",
+        "textTransform": "uppercase",
+        "color": "rgb(14, 24, 19)"
+      }
+    },
+    "bodyBg": "rgb(244, 243, 235)",
+    "htmlBg": "rgb(243, 238, 225)",
+    "scripts": [
+      "https://www.chandebootcamp.com/_vercel/insights/script.js",
+      "https://www.chandebootcamp.com/assets/vendor/barba.umd.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/lenis.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/gsap.min.js",
+      "https://www.chandebootcamp.com/assets/vendor/CustomEase.min.js",
+      "https://www.chandebootcamp.com/assets/js/chande-settings.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-film.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-loading.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-textbox.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-menu.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-transition.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-reveal.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-hero.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-entrance.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-field.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-home.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-wall.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-cursor.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-bubble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-tilt.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-imgtiles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-parallax.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-titlefx.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-eye.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-chips.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-story.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-circles.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-steps.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-members.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-scramble.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-sign.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-form.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-poster.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-g3.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-koi.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-flyer.js?v=202611300535",
+      "https://www.chandebootcamp.com/assets/js/chande-devtools.js?v=202611300535"
+    ],
+    "globals": {
+      "gsap": true,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": true,
+      "lenis": false,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": true,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1910,
+        "cssW": 390,
+        "cssH": 955
+      },
+      {
+        "w": 390,
+        "h": 452,
+        "cssW": 195,
+        "cssH": 226
+      },
+      {
+        "w": 390,
+        "h": 452,
+        "cssW": 195,
+        "cssH": 226
+      },
+      {
+        "w": 390,
+        "h": 452,
+        "cssW": 195,
+        "cssH": 226
+      },
+      {
+        "w": 390,
+        "h": 452,
+        "cssW": 195,
+        "cssH": 226
+      },
+      {
+        "w": 780,
+        "h": 196,
+        "cssW": 390,
+        "cssH": 98
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 365,
+        "cssH": 365
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 183,
+        "cssH": 183
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "cssW": 183,
+        "cssH": 183
+      },
+      {
+        "w": 780,
+        "h": 442,
+        "cssW": 390,
+        "cssH": 221
+      },
+      {
+        "w": 730,
+        "h": 144,
+        "cssW": 365,
+        "cssH": 72
+      },
+      {
+        "w": 780,
+        "h": 200,
+        "cssW": 390,
+        "cssH": 100
+      },
+      {
+        "w": 780,
+        "h": 196,
+        "cssW": 390,
+        "cssH": 98
+      },
+      {
+        "w": 780,
+        "h": 200,
+        "cssW": 390,
+        "cssH": 100
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "cssW": 390,
+        "cssH": 844
+      },
+      {
+        "w": 293,
+        "h": 633,
+        "cssW": 390,
+        "cssH": 844
+      }
+    ],
+    "keyframes": [
+      "hero-dot",
+      "cmenu-ln",
+      "hs-pills",
+      "hs-pills-m",
+      "hs-pills-sm",
+      "hs-pills-ag",
+      "hs-dots",
+      "hs-line-grow",
+      "hs-line-in",
+      "hs-line-out",
+      "hs-bar",
+      "ab-journey"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "film-on cl-loading lenis",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 19881
+  }
+}

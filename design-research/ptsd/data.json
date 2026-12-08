@@ -1,0 +1,591 @@
+{
+  "url": "https://ptsd-hq.vercel.app/",
+  "failed": [],
+  "hoverLog": [
+    "hover 01 nav: \"PTSD HQ\"",
+    "hover 02 nav: \"01 Services\"",
+    "hover 03 nav: \"02 Work\"",
+    "hover 04 nav: \"03 Price\"",
+    "hover 05 nav: \"04 Free check\"",
+    "hover 06 button: \"Sound off\"",
+    "hover 07 button: \"Ask us\"",
+    "hover 08 card: \"Your Business ★ 4.8 · 312 reviews Open \""
+  ],
+  "desktopGate": {
+    "title": "PTSD HQ · Instagram, Google Maps & Websites for Local Businesses",
+    "fonts": [
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "PTSD HQ: Instagram, Google Maps, websites, WhatsApp and GST for local businesses",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "51px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h2": {
+        "text": "Your shop is a hit offline.\nOnline, it’s a ghost town.",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "89.28px",
+        "fontWeight": "720",
+        "letterSpacing": "-3.5712px",
+        "lineHeight": "85.7088px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h3": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "109.44px",
+        "fontWeight": "860",
+        "letterSpacing": "-1.31328px",
+        "lineHeight": "91.9296px",
+        "textTransform": "uppercase",
+        "color": "rgb(18, 17, 16)"
+      },
+      "p": {
+        "text": "P\nT\nS\nD",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "518.4px",
+        "fontWeight": "860",
+        "letterSpacing": "-6.2208px",
+        "lineHeight": "435.456px",
+        "textTransform": "uppercase",
+        "color": "rgb(238, 232, 218)"
+      },
+      "a": {
+        "text": "Skip to content",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "button": {
+        "text": "Enter with sound",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "22.5px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "nav": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      }
+    },
+    "bodyBg": "rgb(238, 232, 218)",
+    "htmlBg": "rgb(238, 232, 218)",
+    "scripts": [
+      "https://ptsd-hq.vercel.app/assets/main-DtD-oEpC.js",
+      "https://ptsd-hq.vercel.app/_vercel/insights/script.js",
+      "https://ptsd-hq.vercel.app/_vercel/speed-insights/script.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": true,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 518,
+        "h": 632,
+        "cssW": 518,
+        "cssH": 632
+      }
+    ],
+    "keyframes": [
+      "gate-fade",
+      "gate-rise",
+      "gate-up",
+      "gate-wrong-out",
+      "gate-strike",
+      "gate-right",
+      "gate-sorry",
+      "live",
+      "bar",
+      "scrollcue",
+      "marquee"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "lenis lenis-stopped has-cursor",
+    "bodyClass": "is-loading",
+    "generator": null,
+    "scrollHeight": 14616
+  },
+  "gateClicked": "Silent mode",
+  "desktop": {
+    "title": "PTSD HQ · Instagram, Google Maps & Websites for Local Businesses",
+    "fonts": [
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "PTSD HQ: Instagram, Google Maps, websites, WhatsApp and GST for local businesses",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "51px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h2": {
+        "text": "Your shop is a hit offline.\nOnline, it’s a ghost town.",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "89.28px",
+        "fontWeight": "720",
+        "letterSpacing": "-3.5712px",
+        "lineHeight": "85.7088px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h3": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "109.44px",
+        "fontWeight": "860",
+        "letterSpacing": "-1.31328px",
+        "lineHeight": "91.9296px",
+        "textTransform": "uppercase",
+        "color": "rgb(18, 17, 16)"
+      },
+      "p": {
+        "text": "P\nT\nS\nD",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "680px",
+        "fontWeight": "860",
+        "letterSpacing": "-8.16px",
+        "lineHeight": "516.8px",
+        "textTransform": "uppercase",
+        "color": "rgb(18, 17, 16)"
+      },
+      "a": {
+        "text": "Skip to content",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "button": {
+        "text": "Sound off",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "650",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "nav": {
+        "text": "01\nServices\n02\nWork\n03\nPrice\n04\nFree check",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      }
+    },
+    "bodyBg": "rgb(238, 232, 218)",
+    "htmlBg": "rgb(238, 232, 218)",
+    "scripts": [
+      "https://ptsd-hq.vercel.app/assets/main-DtD-oEpC.js",
+      "https://ptsd-hq.vercel.app/_vercel/insights/script.js",
+      "https://ptsd-hq.vercel.app/_vercel/speed-insights/script.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": true,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 518,
+        "h": 632,
+        "cssW": 518,
+        "cssH": 632
+      }
+    ],
+    "keyframes": [
+      "gate-fade",
+      "gate-rise",
+      "gate-up",
+      "gate-wrong-out",
+      "gate-strike",
+      "gate-right",
+      "gate-sorry",
+      "live",
+      "bar",
+      "scrollcue",
+      "marquee"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "has-cursor lenis",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 14753
+  },
+  "scroll_1": 427,
+  "scroll_2": 854,
+  "scroll_3": 1282,
+  "scroll_4": 1709,
+  "scroll_5": 2137,
+  "scroll_6": 2564,
+  "scroll_7": 2992,
+  "scroll_8": 3419,
+  "scroll_9": 3847,
+  "scroll_10": 4274,
+  "scroll_11": 4702,
+  "scroll_12": 5129,
+  "scroll_13": 5557,
+  "scroll_14": 5984,
+  "scroll_15": 6411,
+  "scroll_16": 6839,
+  "desktopAfterScroll": {
+    "title": "PTSD HQ · Instagram, Google Maps & Websites for Local Businesses",
+    "fonts": [
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "PTSD HQ: Instagram, Google Maps, websites, WhatsApp and GST for local businesses",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "51px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "h2": {
+        "text": "Your shop is a hit offline.\nOnline, it’s a ghost town.",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "89.28px",
+        "fontWeight": "720",
+        "letterSpacing": "-3.5712px",
+        "lineHeight": "85.7088px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "h3": {
+        "text": "BALLU’S RESORT",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "109.44px",
+        "fontWeight": "860",
+        "letterSpacing": "-1.31328px",
+        "lineHeight": "91.9296px",
+        "textTransform": "uppercase",
+        "color": "oklab(0.866189 -0.0200011 0.168132 / 0.99986)"
+      },
+      "p": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "680px",
+        "fontWeight": "860",
+        "letterSpacing": "-8.16px",
+        "lineHeight": "516.8px",
+        "textTransform": "uppercase",
+        "color": "rgb(238, 232, 218)"
+      },
+      "a": {
+        "text": "Skip to content",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "button": {
+        "text": "Sound off",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "650",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "nav": {
+        "text": "01\nServices\n02\nWork\n03\nPrice\n04\nFree check",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      }
+    },
+    "bodyBg": "rgb(18, 17, 16)",
+    "htmlBg": "rgb(18, 17, 16)",
+    "scripts": [
+      "https://ptsd-hq.vercel.app/assets/main-DtD-oEpC.js",
+      "https://ptsd-hq.vercel.app/_vercel/insights/script.js",
+      "https://ptsd-hq.vercel.app/_vercel/speed-insights/script.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": true,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 518,
+        "h": 632,
+        "cssW": 518,
+        "cssH": 632
+      }
+    ],
+    "keyframes": [
+      "gate-fade",
+      "gate-rise",
+      "gate-up",
+      "gate-wrong-out",
+      "gate-strike",
+      "gate-right",
+      "gate-sorry",
+      "live",
+      "bar",
+      "scrollcue",
+      "marquee"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "has-cursor lenis lenis-scrolling lenis-smooth past-hero",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 14753
+  },
+  "mobile": {
+    "title": "PTSD HQ · Instagram, Google Maps & Websites for Local Businesses",
+    "fonts": [
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Mona Sans Variable",
+        "weight": "200 900",
+        "style": "normal",
+        "status": "loaded"
+      }
+    ],
+    "styles": {
+      "h1": {
+        "text": "PTSD HQ: Instagram, Google Maps, websites, WhatsApp and GST for local businesses",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "51px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h2": {
+        "text": "Your shop is a hit\noffline. Online,\nit’s a ghost town.",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "720",
+        "letterSpacing": "-1.6px",
+        "lineHeight": "38.4px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "h3": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "42px",
+        "fontWeight": "860",
+        "letterSpacing": "-0.504px",
+        "lineHeight": "35.28px",
+        "textTransform": "uppercase",
+        "color": "rgb(18, 17, 16)"
+      },
+      "p": {
+        "text": "P\nT\nS\nD",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "179px",
+        "fontWeight": "860",
+        "letterSpacing": "-2.148px",
+        "lineHeight": "136.04px",
+        "textTransform": "uppercase",
+        "color": "rgb(18, 17, 16)"
+      },
+      "a": {
+        "text": "Skip to content",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(238, 232, 218)"
+      },
+      "button": {
+        "text": "",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "650",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      },
+      "nav": {
+        "text": "01Services\n      02Work\n      03Price\n      04Free check",
+        "fontFamily": "\"Mona Sans Variable\", \"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "450",
+        "letterSpacing": "normal",
+        "lineHeight": "25.5px",
+        "textTransform": "none",
+        "color": "rgb(18, 17, 16)"
+      }
+    },
+    "bodyBg": "rgb(238, 232, 218)",
+    "htmlBg": "rgb(238, 232, 218)",
+    "scripts": [
+      "https://ptsd-hq.vercel.app/assets/main-DtD-oEpC.js",
+      "https://ptsd-hq.vercel.app/_vercel/insights/script.js",
+      "https://ptsd-hq.vercel.app/_vercel/speed-insights/script.js"
+    ],
+    "globals": {
+      "gsap": false,
+      "ScrollTrigger": false,
+      "SplitText": false,
+      "Lenis": false,
+      "lenis": true,
+      "LocomotiveScroll": false,
+      "Swiper": false,
+      "THREE": false,
+      "barba": false,
+      "UnicornStudio": false
+    },
+    "canvases": [
+      {
+        "w": 532,
+        "h": 649,
+        "cssW": 304,
+        "cssH": 371
+      }
+    ],
+    "keyframes": [
+      "gate-fade",
+      "gate-rise",
+      "gate-up",
+      "gate-wrong-out",
+      "gate-strike",
+      "gate-right",
+      "gate-sorry",
+      "live",
+      "bar",
+      "scrollcue",
+      "marquee"
+    ],
+    "unreadableSheets": [],
+    "htmlClass": "lenis",
+    "bodyClass": "",
+    "generator": null,
+    "scrollHeight": 18350
+  }
+}
