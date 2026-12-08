@@ -11,7 +11,7 @@ import { whatsappLink } from '@/data/site';
  */
 export default function Meals() {
   return (
-    <div className="meals">
+    <div className="meals" id="meals">
       <header className="meals-head reveal">
         <p className="eyebrow">Can&apos;t decide?</p>
         <h3>Ready-made meals</h3>

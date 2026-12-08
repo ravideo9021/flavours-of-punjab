@@ -310,7 +310,8 @@ export function getItem(slug) {
   return item;
 }
 
-export const formatRupees = (value) => `₹${value.toLocaleString('en-IN')}`;
+const rupees = new Intl.NumberFormat('en-IN');
+export const formatRupees = (value) => `₹${rupees.format(value)}`;
 
 /** Name for short lists: "Chef Spl. Dal Makhni" -> "Dal Makhni", "Chicken Biryani with Curry / Raita" -> "Chicken Biryani". */
 export const shortName = (name) => name.replace(/^(Chef )?Spl\.\s*/, '').replace(/ with .*$/, '');

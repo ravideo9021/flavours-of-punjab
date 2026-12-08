@@ -43,7 +43,7 @@ export default function TandoorBreads() {
 
         <div className="breads-copy reveal">
           <p className="eyebrow">From the tandoor</p>
-          <h2 id="breads-title">
+          <h2 data-split id="breads-title">
             Breads &amp; kulchas <em>Hot from the clay oven</em>
           </h2>
           <p className="lead">

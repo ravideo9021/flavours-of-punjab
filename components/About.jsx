@@ -6,11 +6,11 @@ const roundedDishes = Math.floor(dishCount / 10) * 10;
 
 export default function About() {
   return (
-    <section className="about section section--open" id="about">
+    <section className="about section" id="about" aria-labelledby="about-title">
       <div className="container about-grid">
-        <div className="about-copy reveal">
-          <p className="eyebrow">Our story</p>
-          <h2>
+        <div className="about-copy">
+          <p className="script">Our story</p>
+          <h2 id="about-title" data-split>
             Every dish tells <em>a Punjabi tale</em>
           </h2>
           <p className="gurmukhi">
@@ -49,15 +49,15 @@ export default function About() {
           </ul>
         </div>
 
-        <div className="about-visual reveal">
-          <div className="about-arch">
+        <div className="about-visual">
+          <div className="about-arch" data-reveal-img>
             <Picture
               name="storefront"
               alt="The Flavours Of Punjab signboard and dining room on Shankar Road, lit up at night"
               sizes="(max-width: 1040px) 88vw, 480px"
             />
           </div>
-          <div className="about-naan" aria-hidden="true">
+          <div className="about-naan" aria-hidden="true" data-parallax="-0.18">
             <Picture name="paneer-tikka-bowl" alt="" sizes="(max-width: 740px) 44vw, 260px" />
           </div>
           <div className="about-seal" aria-hidden="true">

@@ -23,7 +23,7 @@ export default function Reviews() {
       <div className="container">
         <header className="section-head reveal">
           <p className="script">What our guests say</p>
-          <h2 id="reviews-title">Real reviews, real love</h2>
+          <h2 data-split id="reviews-title">Real reviews, real love</h2>
           <p className="lead">
             Don&apos;t just take our word for it — see what diners say about us on Google and Zomato. Eaten with us?
             Your review helps other food lovers find us.

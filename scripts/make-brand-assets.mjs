@@ -8,8 +8,9 @@
  *   app/icon.svg, app/apple-icon.png, public/icon-192.png, public/icon-512.png,
  *   public/icon-maskable-512.png, app/opengraph-image.jpg (+ .alt.txt)
  *
- * The share image renders text with the brand fonts, so install Barlow,
- * Barlow Condensed and Mr Dafoe locally (Google Fonts) before re-running.
+ * The share image renders text with the brand fonts, so install Gloock and
+ * Schibsted Grotesk (Medium and SemiBold) locally before re-running. Static
+ * TTFs can be made from the files in assets/fonts or from Google Fonts.
  */
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -61,12 +62,12 @@ async function shareImage() {
   </svg>`);
   const text = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
     <defs>${GOLD}</defs>
-    <text x="72" y="150" font-family="Mr Dafoe" font-size="54" fill="#E8832A">Authentic taste of Punjab</text>
-    <text x="68" y="266" font-family="Barlow Condensed ExtraBold, Barlow Condensed" font-weight="800" font-size="132" letter-spacing="2" fill="url(#g)">FLAVOURS</text>
-    <text x="74" y="322" font-family="Barlow Condensed ExtraBold, Barlow Condensed" font-weight="800" font-size="46" letter-spacing="8" fill="#CDBB85">OF</text>
-    <text x="68" y="436" font-family="Barlow Condensed ExtraBold, Barlow Condensed" font-weight="800" font-size="132" letter-spacing="2" fill="url(#g)">PUNJAB</text>
-    <text x="72" y="494" font-family="Barlow Medium, Barlow" font-weight="500" font-size="30" fill="#F2E8D5">Punjabi family restaurant · Old Rajinder Nagar</text>
-    <text x="72" y="540" font-family="Barlow Condensed SemiBold, Barlow Condensed" font-weight="600" font-size="26" letter-spacing="3" fill="#9B8B78">DINE-IN · TAKEAWAY · DELIVERY · CATERING</text>
+    <text x="74" y="138" font-family="Schibsted Grotesk" font-weight="600" font-size="22" letter-spacing="5" fill="#E8832A">AUTHENTIC TASTE OF PUNJAB</text>
+    <text x="66" y="276" font-family="Gloock" font-size="138" letter-spacing="-2" fill="url(#g)">Flavours</text>
+    <text x="72" y="338" font-family="Gloock" font-size="58" fill="#E8832A">of</text>
+    <text x="150" y="410" font-family="Gloock" font-size="138" letter-spacing="-2" fill="url(#g)">Punjab</text>
+    <text x="74" y="492" font-family="Schibsted Grotesk" font-weight="500" font-size="29" fill="#F2E8D5">Punjabi family restaurant · Old Rajinder Nagar</text>
+    <text x="74" y="540" font-family="Schibsted Grotesk" font-weight="600" font-size="20" letter-spacing="4" fill="#A8977F">DINE-IN · TAKEAWAY · DELIVERY · CATERING</text>
   </svg>`);
   await sharp(background)
     .composite([

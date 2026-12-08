@@ -11,7 +11,7 @@ export default function OrderOnline() {
       <div className="container order-inner">
         <header className="section-head reveal">
           <p className="script">Craving something special?</p>
-          <h2 id="order-title">Order online</h2>
+          <h2 data-split id="order-title">Order online</h2>
           <p className="lead">
             Hot, fresh Punjabi food at your door. Order on your favourite app — or straight from our kitchen.
           </p>

@@ -1,4 +1,6 @@
-Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Gloock: Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+Schibsted Grotesk: Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+Tiro Gurmukhi: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -70,7 +70,7 @@ export default function Faq() {
       <div className="container faq-grid">
         <header className="faq-head reveal">
           <p className="script">Good to know</p>
-          <h2 id="faq-title">Questions, answered</h2>
+          <h2 data-split id="faq-title">Questions, answered</h2>
           <p className="lead">Anything else on your mind? Send us a message and we will help.</p>
           <a
             className="btn btn-whatsapp"

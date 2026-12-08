@@ -17,7 +17,7 @@ export default function RiceDelights() {
       </div>
       <div className="rice-content reveal">
         <p className="rice-kicker">Biryani • Jeera Rice • Fried Rice</p>
-        <h2 id="rice-title">
+        <h2 data-split id="rice-title">
           Rice delights
           <br />
           for every craving

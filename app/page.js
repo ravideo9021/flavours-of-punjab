@@ -1,8 +1,8 @@
 import Hero from '@/components/Hero';
+import QuickActions from '@/components/QuickActions';
 import About from '@/components/About';
-import Signatures from '@/components/Signatures';
+import SignatureDishes from '@/components/SignatureDishes';
 import Ticker from '@/components/Ticker';
-import Starters from '@/components/Starters';
 import RiceDelights from '@/components/RiceDelights';
 import TandoorBreads from '@/components/TandoorBreads';
 import OrderOnline from '@/components/OrderOnline';
@@ -13,33 +13,34 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import Faq from '@/components/Faq';
 import Visit from '@/components/Visit';
-import StayConnected from '@/components/StayConnected';
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <About />
-      <Signatures />
+      {/* The hero stays put while the first sheet rises over it. */}
+      <div className="hero-stack">
+        <Hero />
+        <div className="sheet sheet--paper">
+          <QuickActions />
+          <About />
+        </div>
+      </div>
+      <SignatureDishes />
       <Ticker
         variant="dark"
-        items={['Tandoori', 'Biryani', 'Butter Chicken', 'Dal Makhni', 'Naan', 'Malai Chaap', 'Paneer Tikka', 'Rogan Josh']}
+        items={['Tandoori', 'Biryani', 'ਪੰਜਾਬ', 'Butter chicken', 'Dal makhni', 'Naan', 'ਤੰਦੂਰ', 'Malai chaap', 'Paneer tikka']}
       />
-      <Starters />
       <RiceDelights />
       <TandoorBreads />
       <OrderOnline />
       <MenuSection />
-      <Ticker
-        items={['Butter Chicken', 'Dal Makhni', 'Biryani', 'Tandoori', 'Paneer Tikka', 'Garlic Naan', 'Rogan Josh', 'Seekh Kebab']}
-      />
+      <Ticker items={['Butter chicken', 'Dal makhni', 'Biryani', 'Tandoori', 'Paneer tikka', 'Garlic naan', 'Rogan josh', 'Seekh kebab']} />
       <PlattersBanner />
       <Events />
       <Gallery />
       <Reviews />
       <Faq />
       <Visit />
-      <StayConnected />
     </>
   );
 }

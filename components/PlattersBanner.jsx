@@ -19,7 +19,7 @@ export default function PlattersBanner() {
       <div className="container platters-inner">
         <div className="platters-copy reveal">
           <p className="eyebrow">Chef&apos;s pick</p>
-          <h2 id="platters-title">Tandoori platters</h2>
+          <h2 data-split id="platters-title">Tandoori platters</h2>
           <p className="lead">
             Share the joy of Punjab — a royal spread of succulent kebabs, tikkas and seekh, straight from the clay oven.
           </p>

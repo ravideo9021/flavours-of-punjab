@@ -160,7 +160,7 @@ export default function Events() {
       <div className="container">
         <header className="section-head reveal">
           <p className="script">Celebrate with us</p>
-          <h2 id="events-title">Events &amp; catering</h2>
+          <h2 data-split id="events-title">Events &amp; catering</h2>
           <p className="lead">From intimate kitty parties to big family functions — we&apos;ll make the occasion special.</p>
         </header>
 

@@ -5,7 +5,57 @@ Rajinder Nagar, New Delhi — dine-in, takeaway, home delivery, parties and
 outdoor catering.
 
 Built with **Next.js 16** (App Router, static pages) and **React 19**, plain CSS,
-and pre-optimised AVIF/WebP images.
+pre-optimised AVIF/WebP images, and GSAP + Lenis for the scroll motion.
+
+## What's new in version 3
+
+A new look and an easier way to order.
+
+**Ordering is quicker**
+
+- **Order from the menu.** Every price on the site is a button: tap it to add
+  that portion (Qtr, Half or Full) to your order. A bar at the bottom shows how
+  many dishes and the running total. **Review & send** lists the order, lets
+  you change quantities and add a note ("less spicy", "no onion"), then opens
+  WhatsApp with the whole order written out. The order is kept if you reload
+  or go to the menu page, and prices are always taken from `data/menu.js`.
+- **One "Order now" button everywhere** (header, phone bar, quick actions,
+  footer) opens a sheet with every way to order, side by side: WhatsApp,
+  Swiggy, Zomato or a call, with the live open / closed status. On phones it
+  slides up from the bottom.
+- **Quick actions** under the hero: order online, see the menu, book a table
+  (WhatsApp with the day, time and number of guests to fill in) and directions.
+- The Swiggy and Zomato buttons stay on the hero, as before.
+
+**A new look**
+
+- **New type.** Gloock (a sharp, high-contrast serif) for the name and
+  headings, Schibsted Grotesk for text and buttons, and Tiro Gurmukhi for the
+  Punjabi words. It replaces Barlow Condensed in capitals and the script font,
+  which looked like every other template.
+- **Hero:** the name runs across the screen in gold, with the turning plate
+  and its golden ring of text below and glass lenses floating over the glow.
+  As you scroll, the cream page rises over the hero like a sheet and the name
+  flies into the logo in the header.
+- **Signature dishes:** seven plates in a row that slides sideways as you
+  scroll on a computer (a swipeable row on phones and tablets), each with its
+  prices ready to add to the order.
+- Headings rise line by line, photos unveil from the bottom, the marquees of
+  dish names speed up and reverse with your scroll, and buttons lean towards
+  the mouse. The footer ends with a large "Flavours of Punjab".
+- The golden rings (hero plate, About seal, breads, platters) are kept.
+
+**Speed, access and security**
+
+- The motion library loads after the page is on screen and is set up in small
+  steps, so it never holds up the first paint or a tap. With "reduce motion"
+  none of it runs and the page is complete as it is.
+- Mobile Lighthouse stays in line with version 2.2 (Performance about 80,
+  depending on the run) with Accessibility 100 on the home and menu pages.
+- Next.js 16.5 and React 19.3, which fix the published Next.js security
+  advisories; `npm audit` reports no known vulnerabilities.
+- Extra security headers: `upgrade-insecure-requests` in the Content Security
+  Policy and `Cross-Origin-Opener-Policy: same-origin`.
 
 ## What's new in version 2.2
 
@@ -65,8 +115,9 @@ the first screen is as fast as before.
 - Hero backdrops are pre-blurred for a depth-of-field look (and ~8x smaller);
   only the first slide loads up front, the next one is fetched in the background.
 - Fonts are self-hosted, subset and preloaded (one ~12 KB file per weight).
-- No runtime image optimiser, no middleware, no animation library: less
-  JavaScript, nothing that can hit a hosting quota.
+- No runtime image optimiser, no middleware: nothing that can hit a hosting
+  quota. (Version 2 had no animation library either; version 3 adds GSAP and
+  Lenis, loaded only after the page is on screen.)
 - Animations pause when off-screen or in a background tab and respect
   "reduce motion". Scroll reveals use CSS scroll-driven animations (no JS).
 
@@ -102,11 +153,15 @@ Accessibility 89 → 99. Desktop: Performance 100.
 | Menu items, prices, veg / non-veg | `data/menu.js` |
 | Ready-made meals (dishes, portions, how many) | `data/meals.js` |
 | Guest reviews shown on the site | `data/reviews.js` (real reviews only) |
+| Signature dishes (which seven, their photos and lines) | `DISHES` in `components/SignatureDishes.jsx` |
+| Dishes in the hero slideshow | `SLIDES` in `components/Hero.jsx` |
+| Words in the scrolling marquees | `app/page.js` |
+| The WhatsApp order message | `cartMessage` in `lib/cart.js` |
 | Photos | `assets/photos/` then `npm run images` |
 
-Dish cards (signatures, starters, platters) read their names, prices and
-veg/non-veg marks from `data/menu.js`, so a price change only needs to be made
-once.
+Signature dishes, the hero, the rice and bread bands, the platters and the
+order buttons read their names, prices and veg/non-veg marks from
+`data/menu.js`, so a price change only needs to be made once.
 
 ### Adding or replacing a photo
 
@@ -143,10 +198,12 @@ app/
   globals.css        design system and all styles
   icon.svg, apple-icon.png, opengraph-image.jpg, manifest.js, robots.js, sitemap.js
 components/          one file per section / UI piece (Hero, MenuExplorer, Events…)
+                     Motion.jsx: all scroll motion (GSAP, ScrollTrigger, SplitText, Lenis)
+                     OrderSheet.jsx, OrderCart.jsx, AddToOrder.jsx: ordering
 data/                site facts, menu, reviews, generated image manifest
-lib/                 opening-hours logic, media-query hook
+lib/                 opening-hours logic, the WhatsApp order (cart.js), media-query hook
 assets/photos/       high-quality master photos (not served directly)
-assets/fonts/        self-hosted Barlow subsets (OFL)
+assets/fonts/        self-hosted Gloock, Schibsted Grotesk and Tiro Gurmukhi subsets (OFL)
 scripts/             image pipeline and brand-asset generator
 public/media/        generated AVIF/WebP files (content-hashed, cached forever)
 ```
@@ -160,5 +217,7 @@ public/media/        generated AVIF/WebP files (content-hashed, cached forever)
 ## License
 
 All rights reserved. This website and its content are the property of
-Flavours Of Punjab. Barlow fonts are used under the SIL Open Font License
-(`assets/fonts/OFL.txt`); brand icons are from Simple Icons (CC0).
+Flavours Of Punjab. Gloock, Schibsted Grotesk and Tiro Gurmukhi are used under
+the SIL Open Font License (`assets/fonts/OFL.txt`); brand icons are from Simple
+Icons (CC0). GSAP is used under its standard no-charge license and Lenis under
+the MIT license.

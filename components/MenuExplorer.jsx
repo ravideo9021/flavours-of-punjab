@@ -2,7 +2,8 @@
 import { useDeferredValue, useEffect, useId, useMemo, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import DietMark from './DietMark';
-import { menu, formatRupees, priceList } from '@/data/menu';
+import AddToOrder from './AddToOrder';
+import { menu, slugify } from '@/data/menu';
 
 const DIETS = [
   { id: 'all', label: 'All' },
@@ -65,21 +66,6 @@ function filterMenu(diet, terms) {
     .filter((category) => category.sections.length > 0);
 }
 
-function Prices({ item, portions }) {
-  const list = priceList({ ...item, portions });
-  if (!list.length) return <span className="mi-prices"><span className="mi-price">—</span></span>;
-  return (
-    <span className="mi-prices">
-      {list.map((p, i) => (
-        <span className="mi-price" key={i}>
-          {p.label && <small>{p.label}</small>}
-          {formatRupees(p.value)}
-        </span>
-      ))}
-    </span>
-  );
-}
-
 function Section({ section, Heading }) {
   return (
     <div className="menu-block">
@@ -92,7 +78,7 @@ function Section({ section, Heading }) {
               {item.name}
               {item.special && <span className="mi-badge">Chef&apos;s special</span>}
             </span>
-            <Prices item={item} portions={section.portions} />
+            <AddToOrder slug={item.slug ?? slugify(item.name)} className="mi-prices" />
           </li>
         ))}
       </ul>

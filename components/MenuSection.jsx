@@ -9,7 +9,7 @@ export default function MenuSection() {
         <div className="menu-card">
           <header className="section-head reveal">
             <p className="script">Our menu</p>
-            <h2 id="menu-title">A feast for every palate</h2>
+            <h2 data-split id="menu-title">A feast for every palate</h2>
             <p className="menu-note">Quarter, half and full portions on many dishes · Prices in ₹, subject to change</p>
           </header>
           <MenuExplorer mode="tabs" headingLevel={3} />

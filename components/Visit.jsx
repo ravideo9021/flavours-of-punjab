@@ -12,7 +12,7 @@ export default function Visit() {
       <div className="container visit-grid">
         <div className="visit-info reveal">
           <p className="script">Visit us</p>
-          <h2 id="visit-title">Find us on Shankar Road</h2>
+          <h2 data-split id="visit-title">Find us on Shankar Road</h2>
           <address className="visit-list">
             <p className="visit-item">
               <MapPin size={20} aria-hidden="true" />

@@ -1,45 +1,45 @@
 import localFont from 'next/font/local';
-import { Mr_Dafoe } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import MobileActionBar from '@/components/MobileActionBar';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import AmbientBackground from '@/components/AmbientBackground';
+import OrderSheet from '@/components/OrderSheet';
+import OrderCart from '@/components/OrderCart';
+import Motion from '@/components/Motion';
 import { SITE_URL, site } from '@/data/site';
 import { openingHoursSpecification } from '@/lib/hours';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
-// Barlow is self-hosted as one small file per weight (see assets/fonts/README.md).
-// Google's split subsets made every "₹" download four extra font files, even
-// though Barlow has no rupee glyph — the sign is drawn by the system font.
+// Self-hosted, subset fonts (see assets/fonts/README.md).
+// Gloock: an editorial high-contrast serif for headings and prices.
 const display = localFont({
-  src: [
-    { path: '../assets/fonts/BarlowCondensed-700.woff2', weight: '700', style: 'normal' },
-    { path: '../assets/fonts/BarlowCondensed-800.woff2', weight: '800', style: 'normal' },
-  ],
+  src: [{ path: '../assets/fonts/Gloock-400.woff2', weight: '400', style: 'normal' }],
   display: 'swap',
-  variable: '--font-barlow-condensed',
-  fallback: ['Arial Narrow', 'Arial', 'sans-serif'],
+  variable: '--font-gloock',
+  adjustFontFallback: 'Times New Roman',
+  fallback: ['Georgia', 'Times New Roman', 'serif'],
 });
 
-const body = localFont({
-  src: [
-    { path: '../assets/fonts/Barlow-400.woff2', weight: '400', style: 'normal' },
-    { path: '../assets/fonts/Barlow-600.woff2', weight: '600', style: 'normal' },
-  ],
+// Schibsted Grotesk: one variable file (weights 400-900) for text, labels and buttons.
+const text = localFont({
+  src: [{ path: '../assets/fonts/SchibstedGrotesk-Variable.woff2', weight: '400 900', style: 'normal' }],
   display: 'swap',
-  variable: '--font-barlow',
+  variable: '--font-schibsted',
   fallback: ['system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
 });
 
-const script = Mr_Dafoe({
-  subsets: ['latin'],
-  weight: '400',
+// Tiro Gurmukhi for the Punjabi lettering; only downloaded where Gurmukhi appears.
+const gurmukhi = localFont({
+  src: [{ path: '../assets/fonts/TiroGurmukhi-400.woff2', weight: '400', style: 'normal' }],
   display: 'swap',
   preload: false,
-  variable: '--font-dafoe',
+  variable: '--font-tiro-gurmukhi',
+  declarations: [{ prop: 'unicode-range', value: 'U+0A01-0A75, U+25CC' }],
+  adjustFontFallback: false,
+  fallback: ['Noto Sans Gurmukhi', 'Gurmukhi MN', 'sans-serif'],
 });
 
 const title = 'Flavours Of Punjab | Authentic Punjabi Restaurant in Rajinder Nagar, Delhi';
@@ -121,8 +121,18 @@ const structuredData = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" data-scroll-behavior="smooth" className={`${display.variable} ${body.variable} ${script.variable}`}>
+    <html
+      lang="en-IN"
+      data-scroll-behavior="smooth"
+      className={`${display.variable} ${text.variable} ${gurmukhi.variable} no-js`}
+      suppressHydrationWarning
+    >
       <body>
+        <script
+          // Lets the CSS hide things that JavaScript will animate in, without
+          // hiding anything when scripts are off or fail to load.
+          dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.replace('no-js','js')" }}
+        />
         <script
           type="application/ld+json"
           // JSON-LD must be inline; the content is static and escapes "<".
@@ -139,6 +149,9 @@ export default function RootLayout({ children }) {
         <Footer />
         <WhatsAppFloat />
         <MobileActionBar />
+        <OrderCart />
+        <OrderSheet />
+        <Motion />
         <Analytics />
         <SpeedInsights />
       </body>

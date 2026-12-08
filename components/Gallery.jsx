@@ -20,7 +20,7 @@ export default function Gallery() {
     <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
       <header className="section-head reveal">
         <p className="script">Visual feast</p>
-        <h2 id="gallery-title">From our kitchen</h2>
+        <h2 data-split id="gallery-title">From our kitchen</h2>
       </header>
       <CoverflowCarousel slides={SLIDES} label="Food gallery" cardWidth="clamp(190px, 25vw, 300px)" sizes="(max-width: 740px) 50vw, 300px" />
     </section>

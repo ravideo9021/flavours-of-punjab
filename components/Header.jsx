@@ -9,8 +9,8 @@ import { site, whatsappLink } from '@/data/site';
 import { hoursSummary } from '@/lib/hours';
 
 const NAV = [
-  { href: '/#about', id: 'about', label: 'About' },
   { href: '/menu', id: 'menu', label: 'Menu' },
+  { href: '/#dishes', id: 'dishes', label: 'Dishes' },
   { href: '/#events', id: 'events', label: 'Events' },
   { href: '/#reviews', id: 'reviews', label: 'Reviews' },
   { href: '/#visit', id: 'visit', label: 'Visit' },
@@ -26,7 +26,11 @@ export default function Header() {
   useEffect(() => {
     let ticking = false;
     const update = () => {
-      setScrolled(window.scrollY > 24);
+      // Over the home page hero the header stays clear (the hero's name flies
+      // into it); it turns solid when the first sheet reaches the top.
+      const hero = document.querySelector('.hero-stack .hero');
+      const headerH = document.querySelector('.site-header')?.offsetHeight || 80;
+      setScrolled(window.scrollY > (hero ? hero.offsetHeight - headerH : 24));
       ticking = false;
     };
     const onScroll = () => {
@@ -37,8 +41,12 @@ export default function Header() {
     };
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+    window.addEventListener('resize', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, [pathname]);
 
   // Highlight the section currently in the middle of the screen (home page).
   useEffect(() => {
@@ -122,9 +130,9 @@ export default function Header() {
             <Phone size={17} aria-hidden="true" />
             <span>{site.phone.display}</span>
           </a>
-          <Link className="btn btn-red header-order" href="/#order">
-            Order Online
-          </Link>
+          <button type="button" className="btn btn-red header-order" data-order data-magnetic aria-haspopup="dialog">
+            Order now
+          </button>
           <button
             type="button"
             className="nav-toggle"

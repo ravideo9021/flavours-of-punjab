@@ -1,10 +1,10 @@
 import Link from 'next/link';
 
 /**
- * Wordmark. Each word carries its own gradient: Safari only paints
+ * Wordmark. Each word is its own element: Safari only paints a gradient
  * `background-clip: text` on an element's own text, and a child with its own
- * layer (opacity, transform, position) inside a clipped parent renders as
- * transparent text — which is why "of" used to vanish on phones.
+ * layer inside a clipped parent renders as transparent text. The hero repeats
+ * this markup at a much larger size so its title can fly into the logo.
  */
 export default function Logo({ className = '', onClick }) {
   return (
